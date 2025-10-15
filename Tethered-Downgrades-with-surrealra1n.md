@@ -8,6 +8,8 @@ And then cd into the surrealra1n folder.
 
 Do not space the -, instead just type (hyphen: -) 2 times.
 
+Make sure your device is connected.
+
 Then run:
 
 sudo ./surrealra1n.sh - -make-custom-ipsw [target iOS version IPSW] [iOS 12.5.7 IPSW] [target iOS version, eg: 10.2.1]
