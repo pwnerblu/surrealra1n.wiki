@@ -12,7 +12,7 @@ Make sure your device is connected.
 
 Then run:
 
-sudo ./surrealra1n.sh - -make-custom-ipsw [target iOS version IPSW] [iOS 12.5.7 IPSW] [target iOS version, eg: 10.2.1]
+./surrealra1n.sh - -make-custom-ipsw [target iOS version IPSW] [iOS 12.5.7 IPSW] [target iOS version, eg: 10.2.1]
 
 Make sure to write the iOS version correctly, as the method to make the restore chain + custom IPSW may vary on iOS versions below 11.3.
 
