@@ -14,7 +14,7 @@ Then run:
 
 Make sure to write the iOS version correctly. iBSS and iBEC filenames are slightly different in iOS 7.0-7.1.2 compared to 8.0-9.3.5.
 
-Wait for the custom IPSW to be made. If you chose to use iOS 8.4.x ramdisk option on iOS 9.0-9.3.5 restores, expect the process to take a little longer.
+Wait for the custom IPSW to be made. If you chose to use iOS 8.4.x ramdisk option on iOS 9.0-9.3.5 restores (if the device came with iOS 8 or earlier originally), expect the process to take a little longer.
 
 Once the restore files are made, you can put your device into DFU mode.
 
