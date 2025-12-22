@@ -25,6 +25,7 @@ Now restore to the target iOS version:
 `./surrealra1n.sh --seprmvr64-restore [target iOS version you made a custom IPSW for, eg: 7.1.2]`
 
 WARNING (A8+ only): You might get an FDR error when trying to restore, especially if you started on iOS 10.3 or later. Solution: Go to iOS 10.2.1 first.
+
 After the device has successfully restored, it should now be in recovery mode.
 
 Now put the device into DFU mode and boot it:
