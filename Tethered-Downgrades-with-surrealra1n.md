@@ -3,7 +3,7 @@
 This is how to downgrade tethered to a SEP compatible iOS version with surrealra1n.
 If you're looking for downgrading to iOS 7.0-9.3.5 SEPless, follow the SEPless Tethered Downgrades with surrealra1n guide instead.
 
-First, open the Linux terminal.
+First, open the terminal.
 
 And then cd into the surrealra1n folder.
 
