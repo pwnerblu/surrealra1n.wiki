@@ -24,7 +24,7 @@ Once Homebrew is installed, install libimobiledevice, zenity, and Rosetta 2.
 
 `brew install binutils` (required for a future update when openra1n stuff is integrated)
 
-`softwareupdate --install-rosetta`
+`softwareupdate --install-rosetta` (only required on arm64 macOS, not on x86_64)
 
 Once that is done, you should be able to run surrealra1n and let it fetch its binaries (make sure to update it if needed).
 
