@@ -1,6 +1,6 @@
 # Getting started:
 
-Currently, to get surrealra1n on macOS (Apple Silicon only at the moment), get the latest v1.3 beta from releases.
+Currently, to get surrealra1n on macOS, get the latest v1.3 beta or RC from releases.
 
 Tested on macOS 15.6 and 26.2.
 
@@ -21,6 +21,8 @@ Once Homebrew is installed, install libimobiledevice, zenity, and Rosetta 2.
 `brew install libimobiledevice`
 
 `brew install zenity`
+
+`brew install binutils` (required for a future update when openra1n stuff is integrated)
 
 `softwareupdate --install-rosetta`
 
