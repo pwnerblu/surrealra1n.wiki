@@ -20,7 +20,9 @@ Once Homebrew is installed, install libimobiledevice, zenity, and Rosetta 2.
 
 `brew install libimobiledevice`
 
-`brew install zenity`
+`brew install libirecovery`
+
+`brew install zenity` (not needed anymore)
 
 `brew install binutils` (required for a future update when openra1n stuff is integrated)
 
