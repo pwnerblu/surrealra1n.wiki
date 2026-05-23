@@ -1,9 +1,5 @@
 # Getting started:
 
-Currently, to get surrealra1n on macOS, get the latest v1.3 beta or RC from releases.
-
-Tested on macOS 15.6, 15.7.5 and 26.2.
-
 Unzip the release you have downloaded, and then open a terminal in the extracted release folder.
 
 Set permissions for `surrealra1n.sh`.
