@@ -48,4 +48,6 @@ Supports seprmvr64 tethered downgrades to 8.4.1 only at this time
 
 ### iPad Air 2 (iPad5,3)
 
-Supports seprmvr64 tethered downgrades to 8.1-8.4.1 at this time
+Supports seprmvr64 tethered downgrades to 8.1-8.4.1 at this time.
+
+For 8.1-9.2.1 downgrades (9.2.1 build you can do is 13D15), you can use [v1.4 beta 4](https://github.com/pwnerblu/surrealra1n/releases/tag/1.4-beta4)
