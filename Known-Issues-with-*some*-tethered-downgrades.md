@@ -1,0 +1,25 @@
+Here's the list of known issues on some tethered downgrades with surrealra1n
+
+# iPad Air 2/mini 4 12.0+ tether downgrades
+
+Deep sleep issues. This is not going to be fixed (and any issues opened regarding deep sleep issues will be closed without response). 
+
+Touch ID will not work on 13.7 and lower. USB accessories will not work on iOS 12.x
+
+Though if you've tether downgraded to 14.8 or lower, jailbreak with the respective jailbreak for your version (for 12.x, use Chimera, for 13.x, use Odyssey, for 14.x, use Taurine), then add julioverne's repo (https://julioverne.github.io) and install Fiona from there. This can impact battery life though
+
+# iPad Air 2/mini 4 11.3-11.4.1 tether downgrades
+
+Electra/unc0ver won't work at all and there will be a kernel panic every single time you attempt to jailbreak it. To be fair, iOS 11 does not have any good jailbreaks at this time, but this can also be because a patched kernel is used.
+
+Touch ID will not work. But everything else should work as normal
+
+# iPad mini 4/iPhone 6 10.3.x tether downgrades
+
+TotallyNotSpyware will not work because the kernel used on the tether downgrade is patched. MeridianFix may work though.
+
+# seprmvr64 downgrades
+
+Touch ID will not work, Passcode will not work, and a lot of other things will not work. On cellular A8(X) devices, baseband will not work as well on the downgraded OS (you can always restore back to latest and your baseband will be fine). On A7 devices, baseband works fine.
+
+
