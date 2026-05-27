@@ -42,9 +42,13 @@ Supports seprmvr64 tethered downgrades to iOS 7.0-9.3.5.
 
 Supports seprmvr64 tethered downgrades to iOS 7.0-7.1.2.
 
+For 7.0-9.3.5 downgrades, you can use [v1.4 beta 5](https://github.com/pwnerblu/surrealra1n/releases/tag/1.4-beta5) 
+
 ### iPhone 6 and 6 Plus
 
 Supports seprmvr64 tethered downgrades to 8.4.1 only at this time
+
+For 8.0-9.2.1 downgrades, you can use [v1.4 beta 5](https://github.com/pwnerblu/surrealra1n/releases/tag/1.4-beta5) 
 
 ### iPad Air 2 (iPad5,3)
 
