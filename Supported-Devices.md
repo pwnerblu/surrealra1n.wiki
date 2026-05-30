@@ -2,6 +2,12 @@ Here's the list of fully supported devices for tethered downgrades (including an
 
 Huge thanks to [Mineek](https://github.com/mineek) for [seprmvr64](https://github.com/mineek/seprmvr64)
 
+# Untethered Downgrades on A8 devices
+
+Supports untethered downgrades to iOS 11.3 or later on devices that ended at iOS 12, and supports untethered downgrades to iOS 14.0 or later on devices that ended at iPadOS 15.
+
+Supports untethered downgrades to 10.3.x for devices that ended at iOS 12 or iPadOS 15, this excludes iPad Air 2, in [development branch only](https://github.com/pwnerblu/surrealra1n/tree/development).
+
 # Tethered downgrades, without seprmvr64 or without using full amount of seprmvr64 patches
 
 ### iPhone 5S
