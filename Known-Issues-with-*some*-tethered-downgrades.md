@@ -1,5 +1,13 @@
 Here's the list of known issues on some tethered downgrades with surrealra1n
 
+# Tether downgrades on A11 devices
+
+Setting a passcode will cause SEP panic skg/skgs. This is not going to be fixed, so don't set a passcode and don't set up Touch ID.
+
+On 16.6.x, iMessage/SMS won't work. This is due to latest iOS 16 cryptex being partially incompatible with 16.6.x
+
+On iOS 14.3-15.x, the device will be unable to activate (this is an issue on 16.x SEP), and potentially other things breaking
+
 # iPad Air 2/mini 4 12.0+ tether downgrades
 
 Deep sleep issues. This is not going to be fixed (and any issues opened regarding deep sleep issues will be closed without response). 
