@@ -24,7 +24,7 @@ Touch ID will not work. But everything else should work as normal
 
 # iPad mini 4/iPhone 6 10.3.x tether downgrades
 
-TotallyNotSpyware will not work because the kernel used on the tether downgrade is patched. MeridianFix may work though.
+TotallyNotSpyware will not work because the kernel used on the tether downgrade is patched. MeridianFix may work though. Touch ID will not work either
 
 # seprmvr64 downgrades
 
