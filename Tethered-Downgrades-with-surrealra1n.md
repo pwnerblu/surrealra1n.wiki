@@ -9,28 +9,32 @@ And then cd into the surrealra1n folder.
 
 Make sure your device is connected.
 
+Set permissions for surrealra1n if needed: `chmod +x surrealra1n.sh`
+
 Then run:
 
-`./surrealra1n.sh --make-custom-ipsw [target iOS version IPSW] [latest iOS IPSW] [target iOS version, eg: 10.2.1]`
+`./surrealra1n.sh`
 
-Make sure to write the iOS version correctly, as the method to make the restore chain + custom IPSW may vary on iOS versions below 11.3.
+Select Downgrade Utilities in the menu options.
 
-Wait for the custom IPSW to be made. It will also make a custom restore ramdisk with the patched ASR. 
+After that, select Restore (Tethered).
 
-Once the restore files are made, you can put your device into DFU mode.
+Then select your target IPSW, and base (latest version IPSW).
 
-WARNING: pwning an A7 device on Linux is hard, so if you don’t have access to a Mac or iOS device to use ipwnder, do not expect it to pwn on the first try.
+Select Start Restore.
 
-Now restore to the target iOS version:
+If it prompts you to enter DFU mode, follow the prompts.
 
-`./surrealra1n.sh --restore [target iOS version you made a custom IPSW for, eg: 10.2.1]`
+Wait for the custom IPSW to be made and for the device to restore.
 
-Note: if you are restoring to iOS 10 tethered, make sure to have the iOS 10.3.3 IPSW because the iOS 10 SEP/Baseband has to be used instead. Additionally if you are using the latest surrealra1n beta and you are restoring to iOS 11.0 - 11.2.6, you will need iOS 10.3.3 IPSW for its SEP, because on iOS 11 versions below 11.3, the iOS 12 SEP is fully incompatible, but the iOS 10 SEP is partially compatible. And you will need to follow additional steps if restoring to iOS 11.0 - 11.2.6 (eg: booting an ssh ramdisk to back up activation tickets, etc)
+# Tether booting (do this each time the device reboots/shuts down)
 
-After the device has successfully restored, it should now be in recovery mode. Note: for iOS 10 tethered restores, the recovery mode has a blank screen.
+After restoring the device, run `./surrealra1n.sh` again.
 
-Now put the device into DFU mode and boot it:
+Now, select Downgrade Utilities once again, but this time, select Just Boot.
 
-`./surrealra1n.sh --boot [iOS version you have restored to, eg: 10.2.1]`
+Input the iOS version you downgraded to when prompted.
 
-Now let it boot and set your device up as usual. You will need to redo the boot command if you shut off, restart, or let the battery die on your device.
+If it prompts you to enter DFU mode, follow the prompts.
+
+If everything is done correctly, your device should boot up!
