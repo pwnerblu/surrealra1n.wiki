@@ -38,6 +38,10 @@ Supports tethered downgrades to iOS 10.1-10.3.3 and 11.3 or later.
 
 Supports tethered downgrades to iOS 11.3 or later. (support may vary in 2.0 beta)
 
+### iPhone XR
+
+Supports tethered downgrades to iOS 14 only. VERY EXPERIMENTAL
+
 # Tethered downgrades **with** seprmvr64
 
 ### iPhone 5S (iPhone6,1 and iPhone6,2)
