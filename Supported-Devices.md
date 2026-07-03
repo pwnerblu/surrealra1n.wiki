@@ -40,7 +40,7 @@ Supports tethered downgrades to iOS 11.3 or later. (support may vary in 2.0 beta
 
 ### iPhone XR
 
-Supports tethered downgrades to iOS 14 only. VERY EXPERIMENTAL
+Supports tethered downgrades to iOS 14.0 beta 4 through 14.8 only. VERY EXPERIMENTAL and requires additional hardware.
 
 # Tethered downgrades **with** seprmvr64
 
