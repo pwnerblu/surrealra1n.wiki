@@ -40,7 +40,7 @@ Supports tethered downgrades to iOS 11.3 or later. (support may vary in 2.0 beta
 
 ### iPhone XR
 
-Supports tethered downgrades to iOS 14.0 beta 4 through 14.8 only. VERY EXPERIMENTAL and requires additional hardware.
+Supports tethered downgrades to iOS 14.0 beta 4 through 15.6.1 only. VERY EXPERIMENTAL and requires additional hardware. Go to [usbliter8 repo](https://github.com/prdgmshift/usbliter8) for more information on what hardware is required to exploit usbliter8
 
 # Tethered downgrades **with** seprmvr64
 
