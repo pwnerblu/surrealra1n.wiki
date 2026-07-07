@@ -42,6 +42,10 @@ Supports tethered downgrades to iOS 11.3 or later. (support may vary in 2.0 beta
 
 Supports tethered downgrades to iOS 14.0 beta 4 through 15.6.1 only. VERY EXPERIMENTAL and requires additional hardware. Go to [usbliter8 repo](https://github.com/prdgmshift/usbliter8) for more information on what hardware is required to exploit usbliter8
 
+### iPhone 11 Pro (untested)
+
+Supports tethered downgrades to iOS 15.4 through 15.6.1 only. VERY EXPERIMENTAL and requires additional hardware. Go to [usbliter8 repo](https://github.com/prdgmshift/usbliter8) for more information on what hardware is required to exploit usbliter8
+
 # Tethered downgrades **with** seprmvr64
 
 ### iPhone 5S (iPhone6,1 and iPhone6,2)
