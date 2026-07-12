@@ -1,0 +1,35 @@
+# Introduction
+
+Last updated: 07/12/2026
+
+So as of 06/18/2026, a bootROM exploit has released for A12/A13 devices (usbliter8 by Paradigm Shift). This requires additional hardware to exploit, such as a Waveshare RP2350 USB-A Mini
+
+This exploit allows for stuff like tether downgrading vulnerable devices, assuming that latest SEP/baseband is compatible with the target iOS, and on iPhone 11 models, assuming that latest Rose firmware is also compatible with the target iOS.
+
+# Supported Devices (in surrealra1n)
+
+iPhone XR: iOS 14.0 - 15.6.1 (SEP is partially incompatible, device WILL be unable to activate)
+
+iPhone 11 Pro: iOS 15.4 - 15.6.1 (SEP is partially incompatible, device WILL be unable to activate. But we are not sure if latest Rose works with iOS 15.4 - 15.6.1 yet, someone should test this)
+
+# Commonly asked questions
+
+Q: What is the likeliness that other devices vulnerable to usbliter8 may be supported in the future?
+
+A: No ETA. We have no idea when we will implement support for it.
+
+Q: Will iOS 16 tethered downgrades be added?
+
+A: We do not know. All we can say is that, it will be tricky, especially because Cryptex1 is a thing on iOS 16. Also, we would have to approach FUD validation patches differently or use latest signed AOP firmware among other things
+
+Q: Can I set a passcode on the tethered downgrade?
+
+A: No. If you do that, the device will SEP panic and reboot.
+
+Q: Will the device get stuck in DFU mode after tether restoring?
+
+A: Yes, but that is only the case on iOS 14 tethered. iOS 15 and later will just drop into recovery mode after.
+
+# Conclusion
+
+surrealra1n support for these devices are entirely experimental and should not be treated as a finished product yet.
