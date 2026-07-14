@@ -19,7 +19,6 @@ iPhone 11 Pro: iOS 15.4 - 15.6.1 (SEP is partially incompatible, device WILL be 
 | 13.7 and below | No. Restore will fail |
 | 14.0b1 - 14.0b4 | Yes, partially. Baseband should be compatible. |
 | 14.0b5 - 15.6.1 | No, partially. Device will not activate. Baseband should be compatible. |
-| 15.0 - 15.6.1 | No, partially. Device will not activate. Baseband should be compatible. |
 
 # Rose compatibility chart (A13 Face ID devices):
 
