@@ -10,7 +10,23 @@ This exploit allows for stuff like tether downgrading vulnerable devices, assumi
 
 iPhone XR: iOS 14.0 - 15.6.1 (SEP is partially incompatible, device WILL be unable to activate)
 
-iPhone 11 Pro: iOS 15.4 - 15.6.1 (SEP is partially incompatible, device WILL be unable to activate. But we are not sure if latest Rose works with iOS 15.4 - 15.6.1 yet, someone should test this)
+iPhone 11 Pro: iOS 15.4 - 15.6.1 (SEP is partially incompatible, device WILL be unable to activate.
+
+# SEP/baseband chart (A12/A13 devices):
+
+| Target iOS | Is it compatible? |
+|----------|------:|
+| 13.7 and below | No. Restore will fail |
+| 14.0b1 - 14.0b4 | Yes, partially. Baseband should be compatible. |
+| 14.0b5 - 15.6.1 | No, partially. Device will not activate. Baseband should be compatible. |
+| 15.0 - 15.6.1 | No, partially. Device will not activate. Baseband should be compatible. |
+
+# Rose compatibility chart (A13 Face ID devices):
+
+| Target iOS | Is it compatible? |
+|----------|------:|
+| 15.3.1 and below | No. Restore might fail, device will not boot |
+| 15.4 and above | Probably. Rose firmware from iOS 26 should work fine for iOS 15.4+ |
 
 # Commonly asked questions
 
