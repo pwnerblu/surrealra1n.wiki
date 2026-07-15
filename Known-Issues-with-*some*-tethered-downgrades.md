@@ -8,6 +8,14 @@ On 16.6.x, iMessage/SMS won't work. This is due to latest iOS 16 cryptex being p
 
 On iOS 14.3-15.x, the device will be unable to activate (this is an issue on 16.x SEP), and potentially other things breaking
 
+# Tether downgrade on A12/A13 device:
+
+Setting a passcode will cause SEP panic skg/skgs. This is not going to be fixed, so don't set a passcode and don't set up Touch ID. Face ID will not work regardless
+
+iOS 14.0-15.x will not activate (this is an issue on latest iOS 18.x/26.x SEP).
+
+iPhone 11 Pro tether downgrade may fail at baseband update stage. See [this issue](https://github.com/pwnerblu/surrealra1n/issues/84) for more information. This may be fixed in the future.
+
 # iPad Air 2/mini 4 12.0+ tether downgrades
 
 Deep sleep issues. This is not going to be fixed (and any issues opened regarding deep sleep issues will be closed without response). 
