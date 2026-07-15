@@ -15,6 +15,7 @@ Setting a passcode will cause SEP panic skg/skgs. This is not going to be fixed,
 iOS 14.0-15.x will not activate (this is an issue on latest iOS 18.x/26.x SEP).
 
 iPhone 11 Pro tether downgrade may fail at baseband update stage. See [this issue](https://github.com/pwnerblu/surrealra1n/issues/84) for more information. This may be fixed in the future.
+UPDATE: There is a workaround, but it does break baseband 
 
 # iPad Air 2/mini 4 12.0+ tether downgrades
 
