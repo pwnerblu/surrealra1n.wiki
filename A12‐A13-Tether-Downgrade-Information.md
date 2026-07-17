@@ -10,13 +10,31 @@ This exploit allows for stuff like tether downgrading vulnerable devices, assumi
 
 iPhone XR: iOS 14.0 - 15.6.1 (SEP is partially incompatible, device WILL be unable to activate)
 
-iPhone 11 Pro: iOS 15.4 - 15.6.1 (SEP is partially incompatible, device WILL be unable to activate.
+iPhone XS: iOS 14.0 - 15.6.1 (SEP is partially incompatible, device WILL be unable to activate)
 
-# SEP/baseband chart (A12/A13 devices):
+iPhone XS Max: iOS 14.0 - 15.6.1 (SEP is partially incompatible, device WILL be unable to activate)
+
+iPhone SE 2nd generation: iOS 13.4.1 - 15.6.1, excluding iOS 14 (SEP is partially incompatible, device WILL be unable to activate)
+
+iPhone 11: iOS 15.4 - 15.6.1 (SEP is partially incompatible, device WILL be unable to activate)
+
+iPhone 11 Pro: iOS 15.4 - 15.6.1 (SEP is partially incompatible, device WILL be unable to activate)
+
+iPhone 11 Pro Max: iOS 15.4 - 15.6.1 (SEP is partially incompatible, device WILL be unable to activate)
+
+# SEP/baseband chart (A12 devices):
 
 | Target iOS | Is it compatible? |
 |----------|------:|
 | 13.7 and below | No. Restore will fail |
+| 14.0b1 - 14.0b4 | Yes, partially. Baseband should be compatible. |
+| 14.0b5 - 15.6.1 | No, partially. Device will not activate. Baseband should be compatible. |
+
+# SEP/baseband chart (A13 devices):
+
+| Target iOS | Is it compatible? |
+|----------|------:|
+| 13.4 - 13.7 | Yes. But expect some things to break |
 | 14.0b1 - 14.0b4 | Yes, partially. Baseband should be compatible. |
 | 14.0b5 - 15.6.1 | No, partially. Device will not activate. Baseband should be compatible. |
 
