@@ -10,12 +10,13 @@ On iOS 14.3-15.x, the device will be unable to activate (this is an issue on 16.
 
 # Tether downgrade on A12/A13 device:
 
+On iPhone SE 2, Home Button will not work on iOS 13 and 15
+
 Setting a passcode will cause SEP panic skg/skgs. This is not going to be fixed, so don't set a passcode and don't set up Touch ID. Face ID will not work regardless
 
 iOS 14.0-15.x will not activate (this is an issue on latest iOS 18.x/26.x SEP).
 
-iPhone 11 Pro tether downgrade may fail at baseband update stage. See [this issue](https://github.com/pwnerblu/surrealra1n/issues/84) for more information. This may be fixed in the future.
-UPDATE: There is a workaround, but it does break baseband 
+iPhone 11 Pro tether downgrade is not supported at this time due to restoring issues
 
 # iPad Air 2/mini 4 12.0+ tether downgrades
 
