@@ -54,6 +54,10 @@ Supports tethered downgrades to iOS 14.0 beta 4 through 15.6.1 only. VERY EXPERI
 
 Supports tethered downgrades to iPadOS 14.0 beta 4 through 15.6.1 only. VERY EXPERIMENTAL and requires additional hardware. Go to [usbliter8 repo](https://github.com/prdgmshift/usbliter8) for more information on what hardware is required to exploit usbliter8
 
+### iPad Air 3 (untested)
+
+Supports tethered downgrades to iPadOS 14.0 beta 4 through 15.6.1 only. VERY EXPERIMENTAL and requires additional hardware. Go to [usbliter8 repo](https://github.com/prdgmshift/usbliter8) for more information on what hardware is required to exploit usbliter8
+
 ### iPhone SE 2nd generation
 
 Supports tethered downgrades to iOS 13.4.1 through 15.6.1 only. VERY EXPERIMENTAL and requires additional hardware. Go to [usbliter8 repo](https://github.com/prdgmshift/usbliter8) for more information on what hardware is required to exploit usbliter8
