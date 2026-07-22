@@ -14,6 +14,8 @@ iPhone XS: iOS 14.0 - 15.6.1 (SEP is partially incompatible, device WILL be unab
 
 iPhone XS Max: iOS 14.0 - 15.6.1 (SEP is partially incompatible, device WILL be unable to activate)
 
+iPad mini 5/iPad Air 3: iPadOS 14.0 - 15.6.1 (SEP is partially incompatible, device WILL be unable to activate)
+
 iPhone SE 2nd generation: iOS 13.4.1 - 15.6.1, excluding iOS 14 (SEP is partially incompatible, device WILL be unable to activate)
 
 iPhone 11: iOS 15.4 - 15.6.1 (SEP is partially incompatible, device WILL be unable to activate)
