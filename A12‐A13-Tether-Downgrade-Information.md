@@ -16,13 +16,13 @@ iPhone XS Max: iOS 14.0 - 15.6.1 (SEP is partially incompatible, device WILL be 
 
 iPad mini 5/iPad Air 3: iPadOS 14.0 - 15.6.1 (SEP is partially incompatible, device WILL be unable to activate)
 
-iPhone SE 2nd generation: iOS 13.4.1 - 15.6.1, excluding iOS 14 (SEP is partially incompatible, device WILL be unable to activate)
+iPhone SE 2nd generation: iOS 13.4.1 - 15.6.1 (SEP is partially incompatible, device WILL be unable to activate on iOS 14/15)
 
-iPhone 11: iOS 15.4 - 15.6.1 (SEP is partially incompatible, device WILL be unable to activate)
+iPhone 11: iOS 13.4 - 15.6.1 (SEP is partially incompatible, device WILL be unable to activate on iOS 14/15)
 
-iPhone 11 Pro: iOS 15.4 - 15.6.1 (SEP is partially incompatible, device WILL be unable to activate)
+iPhone 11 Pro: iOS 13.4 - 15.6.1 (SEP is partially incompatible, device WILL be unable to activate on iOS 14/15)
 
-iPhone 11 Pro Max: iOS 15.4 - 15.6.1 (SEP is partially incompatible, device WILL be unable to activate)
+iPhone 11 Pro Max: iOS 13.4 - 15.6.1 (SEP is partially incompatible, device WILL be unable to activate on iOS 14/15)
 
 # SEP/baseband chart (A12 devices):
 
@@ -39,13 +39,6 @@ iPhone 11 Pro Max: iOS 15.4 - 15.6.1 (SEP is partially incompatible, device WILL
 | 13.4 - 13.7 | Yes. But expect some things to break |
 | 14.0b1 - 14.0b4 | Yes, partially. Baseband should be compatible. |
 | 14.0b5 - 15.6.1 | No, partially. Device will not activate. Baseband should be compatible. |
-
-# Rose compatibility chart (A13 Face ID devices):
-
-| Target iOS | Is it compatible? |
-|----------|------:|
-| 15.3.1 and below | No. Restore might fail, device will not boot |
-| 15.4 and above | Probably. Rose firmware from iOS 26 should work fine for iOS 15.4+ |
 
 # Commonly asked questions
 
