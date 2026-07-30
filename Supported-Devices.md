@@ -64,15 +64,15 @@ Supports tethered downgrades to iOS 13.4.1 through 15.6.1 only. VERY EXPERIMENTA
 
 ### iPhone 11
 
-Supports tethered downgrades to iOS 15.4 through 15.6.1 only. VERY EXPERIMENTAL and requires additional hardware. Go to [usbliter8 repo](https://github.com/prdgmshift/usbliter8) for more information on what hardware is required to exploit usbliter8
+Supports tethered downgrades to iOS 13.4 through 15.6.1 only. VERY EXPERIMENTAL and requires additional hardware. Go to [usbliter8 repo](https://github.com/prdgmshift/usbliter8) for more information on what hardware is required to exploit usbliter8
 
 ### iPhone 11 Pro
 
-Supports tethered downgrades to iOS 15.4 through 15.6.1 only. VERY EXPERIMENTAL and requires additional hardware. Go to [usbliter8 repo](https://github.com/prdgmshift/usbliter8) for more information on what hardware is required to exploit usbliter8
+Supports tethered downgrades to iOS 13.4 through 15.6.1 only. VERY EXPERIMENTAL and requires additional hardware. Go to [usbliter8 repo](https://github.com/prdgmshift/usbliter8) for more information on what hardware is required to exploit usbliter8
 
 ### iPhone 11 Pro Max
 
-Supports tethered downgrades to iOS 15.4 through 15.6.1 only. VERY EXPERIMENTAL and requires additional hardware. Go to [usbliter8 repo](https://github.com/prdgmshift/usbliter8) for more information on what hardware is required to exploit usbliter8
+Supports tethered downgrades to iOS 13.4 through 15.6.1 only. VERY EXPERIMENTAL and requires additional hardware. Go to [usbliter8 repo](https://github.com/prdgmshift/usbliter8) for more information on what hardware is required to exploit usbliter8
 
 # Tethered downgrades **with** seprmvr64
 
