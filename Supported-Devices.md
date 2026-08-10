@@ -40,39 +40,39 @@ Supports tethered downgrades to iOS 11.3 or later. (support may vary in 2.0 beta
 
 ### iPhone XR
 
-Supports tethered downgrades to iOS 14.0 beta 4 through 16.6.1 only (16.0.3 at maximum for Linux). VERY EXPERIMENTAL and requires additional hardware. Go to [usbliter8 repo](https://github.com/prdgmshift/usbliter8) for more information on what hardware is required to exploit usbliter8
+Supports tethered downgrades to iOS 14.0 beta 4 through 16.6.1 only. VERY EXPERIMENTAL and requires additional hardware. Go to [usbliter8 repo](https://github.com/prdgmshift/usbliter8) for more information on what hardware is required to exploit usbliter8
 
 ### iPhone XS
 
-Supports tethered downgrades to iOS 14.0 beta 4 through 16.6.1 only (16.0.3 at maximum for Linux). VERY EXPERIMENTAL and requires additional hardware. Go to [usbliter8 repo](https://github.com/prdgmshift/usbliter8) for more information on what hardware is required to exploit usbliter8
+Supports tethered downgrades to iOS 14.0 beta 4 through 16.6.1 only. VERY EXPERIMENTAL and requires additional hardware. Go to [usbliter8 repo](https://github.com/prdgmshift/usbliter8) for more information on what hardware is required to exploit usbliter8
 
 ### iPhone XS Max
 
-Supports tethered downgrades to iOS 14.0 beta 4 through 16.6.1 only (16.0.3 at maximum for Linux). VERY EXPERIMENTAL and requires additional hardware. Go to [usbliter8 repo](https://github.com/prdgmshift/usbliter8) for more information on what hardware is required to exploit usbliter8
+Supports tethered downgrades to iOS 14.0 beta 4 through 16.6.1 only. VERY EXPERIMENTAL and requires additional hardware. Go to [usbliter8 repo](https://github.com/prdgmshift/usbliter8) for more information on what hardware is required to exploit usbliter8
 
 ### iPad mini 5
 
-Supports tethered downgrades to iPadOS 14.0 beta 4 through 16.6.1 only (15.7 at maximum for Linux). VERY EXPERIMENTAL and requires additional hardware. Go to [usbliter8 repo](https://github.com/prdgmshift/usbliter8) for more information on what hardware is required to exploit usbliter8
+Supports tethered downgrades to iPadOS 14.0 beta 4 through 16.6.1 only. VERY EXPERIMENTAL and requires additional hardware. Go to [usbliter8 repo](https://github.com/prdgmshift/usbliter8) for more information on what hardware is required to exploit usbliter8
 
 ### iPad Air 3 (untested)
 
-Supports tethered downgrades to iPadOS 14.0 beta 4 through 16.6.1 only (15.7 at maximum for Linux). VERY EXPERIMENTAL and requires additional hardware. Go to [usbliter8 repo](https://github.com/prdgmshift/usbliter8) for more information on what hardware is required to exploit usbliter8
+Supports tethered downgrades to iPadOS 14.0 beta 4 through 16.6.1 only. VERY EXPERIMENTAL and requires additional hardware. Go to [usbliter8 repo](https://github.com/prdgmshift/usbliter8) for more information on what hardware is required to exploit usbliter8
 
 ### iPhone SE 2nd generation
 
-Supports tethered downgrades to iOS 13.4.1 through 16.6.1 only (16.0.3 at maximum for Linux). VERY EXPERIMENTAL and requires additional hardware. Go to [usbliter8 repo](https://github.com/prdgmshift/usbliter8) for more information on what hardware is required to exploit usbliter8
+Supports tethered downgrades to iOS 13.4.1 through 16.6.1 only. VERY EXPERIMENTAL and requires additional hardware. Go to [usbliter8 repo](https://github.com/prdgmshift/usbliter8) for more information on what hardware is required to exploit usbliter8
 
 ### iPhone 11
 
-Supports tethered downgrades to iOS 13.4 through 16.6.1 only (16.0.3 at maximum for Linux). VERY EXPERIMENTAL and requires additional hardware. Go to [usbliter8 repo](https://github.com/prdgmshift/usbliter8) for more information on what hardware is required to exploit usbliter8
+Supports tethered downgrades to iOS 13.4 through 16.6.1 only. VERY EXPERIMENTAL and requires additional hardware. Go to [usbliter8 repo](https://github.com/prdgmshift/usbliter8) for more information on what hardware is required to exploit usbliter8
 
 ### iPhone 11 Pro
 
-Supports tethered downgrades to iOS 13.4 through 16.6.1 only (16.0.3 at maximum for Linux). VERY EXPERIMENTAL and requires additional hardware. Go to [usbliter8 repo](https://github.com/prdgmshift/usbliter8) for more information on what hardware is required to exploit usbliter8
+Supports tethered downgrades to iOS 13.4 through 16.6.1 only. VERY EXPERIMENTAL and requires additional hardware. Go to [usbliter8 repo](https://github.com/prdgmshift/usbliter8) for more information on what hardware is required to exploit usbliter8
 
 ### iPhone 11 Pro Max
 
-Supports tethered downgrades to iOS 13.4 through 16.6.1 only (16.0.3 at maximum for Linux). VERY EXPERIMENTAL and requires additional hardware. Go to [usbliter8 repo](https://github.com/prdgmshift/usbliter8) for more information on what hardware is required to exploit usbliter8
+Supports tethered downgrades to iOS 13.4 through 16.6.1 only. VERY EXPERIMENTAL and requires additional hardware. Go to [usbliter8 repo](https://github.com/prdgmshift/usbliter8) for more information on what hardware is required to exploit usbliter8
 
 # Tethered downgrades **with** seprmvr64
 
