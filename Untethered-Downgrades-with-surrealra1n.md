@@ -1,6 +1,6 @@
 # Full guide:
 
-This is how to downgrade untethered to a SEP compatible iOS version with surrealra1n.
+This is how to downgrade untethered to a SEP compatible *or* compatible to untether downgrade to iOS version with surrealra1n.
 
 **THIS REQUIRES VALID SHSH BLOBS FOR THE VERSION YOU'RE GOING TO! IF YOU DON'T HAVE VALID SHSH BLOBS, DO NOT PROCEED WITH THIS AND INSTEAD, FOLLOW [THE TETHERED DOWNGRADE GUIDE](https://github.com/pwnerblu/surrealra1n/wiki/Tethered-Downgrades-with-surrealra1n).**
 
