@@ -10,7 +10,7 @@ On iOS 14.3-15.x, the device will be unable to activate (this is an issue on 16.
 
 # Tether downgrade on A12/A13 device:
 
-On iPhone SE 2, Home Button will not work on iOS 13 and 15
+On iPhone SE 2, Home Button will not work on tethered downgrade
 
 Setting a passcode will cause SEP panic skg/skgs. This is not going to be fixed, so don't set a passcode and don't set up Touch ID. Face ID will not work regardless
 
